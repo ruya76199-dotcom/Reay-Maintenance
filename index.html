@@ -1,0 +1,1049 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="رعاية للصيانة - خدمات صيانة وتنظيف منزلية متكاملة في الرياض وجدة والدمام بضمان 30 يوماً وفنيين معتمدين." />
+  <title>رعاية للصيانة | خدمات منزلية احترافية في الرياض وجدة والدمام</title>
+
+  <!-- Google Font: Tajawal -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Scroll Progress Indicator -->
+  <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Custom Mouse Cursor (Desktop Only) -->
+  <div id="custom-cursor" class="custom-cursor" aria-hidden="true">
+    <div class="cursor-ring"></div>
+    <div class="cursor-dot"></div>
+  </div>
+
+  <!-- Preloader -->
+  <div id="preloader" class="preloader" role="status" aria-label="جاري التحميل">
+    <div class="preloader-inner">
+      <div class="preloader-emblem">
+        <svg class="preloader-svg" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+          <path d="M32 6L54 16V31C54 45.2 44.6 54.8 32 58C19.4 54.8 10 45.2 10 31V16L32 6Z" />
+          <path d="M24 32L30 38L41 25" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </div>
+      <div class="preloader-brand">رعاية</div>
+      <div class="preloader-sub" data-i18n="brand_sub">للصيانة والخدمات المنزلية</div>
+    </div>
+  </div>
+
+  <!-- Sticky Glassmorphic Header -->
+  <header id="site-header" class="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="brand" aria-label="رعاية للصيانة">
+        <span class="brand-icon">
+          <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <path d="M16 3L27 8V15.5C27 22.8 22.3 27.6 16 29.5C9.7 27.6 5 22.8 5 15.5V8L16 3Z" />
+            <path d="M11.5 16.2L14.8 19.5L21 12.8" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong data-i18n="brand_name">رعاية للصيانة</strong>
+          <small data-i18n="brand_cities">الرياض • جدة • الدمام</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="التنقل الرئيسي">
+        <a href="#services" data-i18n="nav_services">الخدمات</a>
+        <a href="#booking" data-i18n="nav_booking">اطلب خدمة</a>
+        <a href="#coverage" data-i18n="nav_coverage">التغطية</a>
+        <a href="#calculator" data-i18n="nav_calculator">حاسبة السعر</a>
+        <a href="#faq" data-i18n="nav_faq">الأسئلة</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:+966561234567" class="header-phone" data-contact-tel="main" aria-label="اتصل بنا 056 123 4567">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+          </svg>
+          <span dir="ltr" data-contact-text="main">056 123 4567</span>
+        </a>
+
+        <button id="lang-toggle" type="button" class="btn btn-ghost btn-lang" aria-label="تبديل اللغة">EN</button>
+
+        <a href="#booking" class="btn btn-primary btn-shine header-cta" data-i18n="nav_order_now">اطلب الآن</a>
+
+        <button id="mobile-menu-btn" type="button" class="mobile-menu-btn" aria-label="القائمة" aria-expanded="false" aria-controls="mobile-drawer">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-drawer" class="mobile-drawer" hidden>
+      <nav class="mobile-drawer-links">
+        <a href="#services" data-i18n="nav_services">الخدمات</a>
+        <a href="#booking" data-i18n="nav_booking">اطلب خدمة</a>
+        <a href="#coverage" data-i18n="nav_coverage">التغطية</a>
+        <a href="#calculator" data-i18n="nav_calculator">حاسبة السعر</a>
+        <a href="#offers" data-i18n="nav_offers">العروض</a>
+        <a href="#faq" data-i18n="nav_faq">الأسئلة</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. HERO SECTION -->
+    <section id="hero" class="hero">
+      <canvas id="hero-canvas" class="hero-canvas" aria-hidden="true"></canvas>
+      <div class="hero-gradient-layer" aria-hidden="true"></div>
+      <div class="hero-grid-overlay" data-parallax="0.15" aria-hidden="true"></div>
+
+      <!-- Floating Service Icons around Hero -->
+      <div class="hero-floats" aria-hidden="true">
+        <div class="float-badge float-1">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <rect x="2" y="6" width="20" height="10" rx="2" />
+            <path d="M6 12h12M8 19l-1 2M12 19v2M16 19l1 2" stroke-linecap="round" />
+          </svg>
+        </div>
+        <div class="float-badge float-2">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z" />
+          </svg>
+        </div>
+        <div class="float-badge float-3">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" stroke-linejoin="round" />
+          </svg>
+        </div>
+        <div class="float-badge float-4">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M12 3l1.8 4.2L18 9l-4.2 1.8L12 15l-1.8-4.2L6 9l4.2-1.8L12 3z" />
+            <path d="M5 18l.9 2.1L8 21l-2.1.9L5 24l-.9-2.1L2 21l2.1-.9L5 18z" />
+          </svg>
+        </div>
+      </div>
+
+      <div class="container hero-container">
+        <div class="hero-content">
+          <div class="hero-pill reveal" data-reveal="fade-up">
+            <span class="pulse-dot"></span>
+            <span data-i18n="hero_pill">استجابة فورية في الرياض وجدة والدمام</span>
+          </div>
+
+          <h1 class="hero-title reveal" data-reveal="fade-up" data-delay="100">
+            <span class="hero-title-static" data-i18n="hero_title_prefix">حلول احترافية في</span>
+            <span class="hero-typewriter-wrap">
+              <span id="typewriter-text" class="hero-typewriter metallic-text">صيانة تكييف</span>
+              <span class="typewriter-caret" aria-hidden="true"></span>
+            </span>
+          </h1>
+
+          <p class="hero-subtitle reveal" data-reveal="fade-up" data-delay="180" data-i18n="hero_subtitle">
+            فنيون معتمدون يصلون لباب منزلك خلال 60 دقيقة، بأحدث المعدات وأسعار شفافة تدفعها بعد إتمام الخدمة ورضاك التام.
+          </p>
+
+          <ul class="hero-trust-list reveal" data-reveal="fade-up" data-delay="260">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                <path d="M9 12l2 2 4-4" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              <span data-i18n="trust_1">ضمان حقيقي 30 يوماً</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                <circle cx="12" cy="12" r="9" />
+                <path d="M12 7v5l3 2" stroke-linecap="round" />
+              </svg>
+              <span data-i18n="trust_2">وصول خلال 60 دقيقة</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                <rect x="2" y="5" width="20" height="14" rx="2" />
+                <path d="M2 10h20" />
+              </svg>
+              <span data-i18n="trust_3">الدفع بعد انتهاء الخدمة</span>
+            </li>
+          </ul>
+
+          <div class="hero-cta-row reveal" data-reveal="fade-up" data-delay="320">
+            <a href="#booking" class="btn btn-primary btn-shine" data-i18n="hero_btn_full">احجز خدمة الآن</a>
+            <a href="#calculator" class="btn btn-outline" data-i18n="hero_btn_calc">احسب التكلفة</a>
+          </div>
+        </div>
+
+        <!-- Quick Request Form -->
+        <aside class="hero-quick-card glass-card reveal" data-reveal="zoom" data-delay="220">
+          <div class="quick-card-head">
+            <h2 data-i18n="quick_title">طلب سريع في 30 ثانية</h2>
+            <p data-i18n="quick_sub">اختر خدمتك وسيتواصل معك المنسق فوراً</p>
+          </div>
+
+          <form id="quick-form" class="quick-form" novalidate>
+            <div class="form-group">
+              <label for="quick-service" data-i18n="label_service">الخدمة المطلوبة</label>
+              <select id="quick-service" name="service" required>
+                <option value="ac" data-i18n="srv_ac">صيانة وتنظيف تكييف</option>
+                <option value="plumbing" data-i18n="srv_plumbing">سباكة</option>
+                <option value="electricity" data-i18n="srv_electricity">كهرباء</option>
+                <option value="cleaning" data-i18n="srv_cleaning">تنظيف منازل</option>
+                <option value="pest" data-i18n="srv_pest">مكافحة حشرات</option>
+                <option value="moving" data-i18n="srv_moving">نقل أثاث</option>
+                <option value="painting" data-i18n="srv_painting">دهانات</option>
+                <option value="insulation" data-i18n="srv_insulation">عزل أسطح</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="quick-city" data-i18n="label_city">المدينة</label>
+              <select id="quick-city" name="city" required>
+                <option value="riyadh" data-i18n="city_riyadh">الرياض</option>
+                <option value="jeddah" data-i18n="city_jeddah">جدة</option>
+                <option value="dammam" data-i18n="city_dammam">الدمام</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="quick-phone" data-i18n="label_phone">رقم الجوال</label>
+              <input
+                id="quick-phone"
+                name="phone"
+                type="tel"
+                inputmode="tel"
+                dir="ltr"
+                placeholder="05XXXXXXXX"
+                maxlength="14"
+                required
+              />
+              <span id="quick-phone-error" class="field-error" aria-live="polite"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-shine btn-block" data-i18n="quick_submit">
+              إرسال الطلب الفوري
+            </button>
+          </form>
+
+          <div id="quick-success" class="quick-success" hidden>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <circle cx="12" cy="12" r="10" />
+              <path d="M8 12.5l2.5 2.5 5.5-5.5" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            <h3 data-i18n="quick_done_title">تم استلام طلبك بنجاح!</h3>
+            <p id="quick-done-text"></p>
+            <a id="quick-wa-link" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-block" data-i18n="quick_wa_open">
+              تأكيد مباشر عبر واتساب
+            </a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 2. ENDLESS HORIZONTAL MARQUEE -->
+    <section class="marquee-section" aria-label="مميزات رعاية للصيانة">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span class="marquee-item"><i class="m-dot"></i><span data-i18n="mq_1">ضمان 30 يوماً</span></span>
+          <span class="marquee-item"><i class="m-dot"></i><span data-i18n="mq_2">فنيون معتمدون</span></span>
+          <span class="marquee-item"><i class="m-dot"></i><span data-i18n="mq_3">دفع بعد الخدمة</span></span>
+          <span class="marquee-item"><i class="m-dot"></i><span data-i18n="mq_4">وصول خلال 60 دقيقة</span></span>
+          <span class="marquee-item"><i class="m-dot"></i><span data-i18n="mq_5">أسعار واضحة بدون رسوم خفية</span></span>
+          <span class="marquee-item"><i class="m-dot"></i><span data-i18n="mq_6">خدمة 24 ساعة في الرياض وجدة والدمام</span></span>
+        </div>
+        <div class="marquee-group" aria-hidden="true">
+          <span class="marquee-item"><i class="m-dot"></i><span data-i18n="mq_1">ضمان 30 يوماً</span></span>
+          <span class="marquee-item"><i class="m-dot"></i><span data-i18n="mq_2">فنيون معتمدون</span></span>
+          <span class="marquee-item"><i class="m-dot"></i><span data-i18n="mq_3">دفع بعد الخدمة</span></span>
+          <span class="marquee-item"><i class="m-dot"></i><span data-i18n="mq_4">وصول خلال 60 دقيقة</span></span>
+          <span class="marquee-item"><i class="m-dot"></i><span data-i18n="mq_5">أسعار واضحة بدون رسوم خفية</span></span>
+          <span class="marquee-item"><i class="m-dot"></i><span data-i18n="mq_6">خدمة 24 ساعة في الرياض وجدة والدمام</span></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. SERVICES SECTION -->
+    <section id="services" class="section">
+      <div class="container">
+        <div class="section-head reveal" data-reveal="fade-up">
+          <span class="section-tag" data-i18n="services_tag">خدماتنا المتكاملة</span>
+          <h2 class="section-title metallic-text" data-i18n="services_title">كل ما يحتاجه منزلك تحت سقف واحد</h2>
+          <p class="section-desc" data-i18n="services_desc">اختر الخدمة المطلوبة ليتم تعبئتها مباشرة في نموذج الطلب، بأسعار تبدأ من أرقام واضحة.</p>
+        </div>
+
+        <div class="services-grid">
+          <!-- 1. AC -->
+          <article class="service-card glass-card reveal" data-reveal="fade-up" data-delay="0" data-service="ac" tabindex="0">
+            <div class="card-glow" aria-hidden="true"></div>
+            <div class="service-icon icon-ac">
+              <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <rect x="6" y="8" width="36" height="18" rx="3" />
+                <circle class="ac-fan" cx="24" cy="17" r="5" />
+                <path class="ac-fan-blades" d="M24 12v10M19 17h10" stroke-linecap="round" />
+                <path class="ac-air" d="M15 31c-1 2 1 4 0 6M24 31c-1 2 1 4 0 6M33 31c-1 2 1 4 0 6" stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3 data-i18n="srv_ac_title">صيانة وتنظيف تكييف</h3>
+            <p data-i18n="srv_ac_desc">تركيب، غسيل سبليت ومركزي، شحن فريون، وفحص شامل بأعلى كفاءة تبريد.</p>
+            <div class="service-footer">
+              <span class="service-price"><span data-i18n="starts_from">يبدأ من</span> <strong data-i18n="price_99">99 ريال</strong></span>
+              <span class="service-link" data-i18n="choose_btn">اختر الخدمة ←</span>
+            </div>
+          </article>
+
+          <!-- 2. Plumbing -->
+          <article class="service-card glass-card reveal" data-reveal="fade-up" data-delay="60" data-service="plumbing" tabindex="0">
+            <div class="card-glow" aria-hidden="true"></div>
+            <div class="service-icon icon-plumbing">
+              <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <path d="M10 14h20a6 6 0 0 1 6 6v4h-6v-4H10v-6z" stroke-linejoin="round" />
+                <path d="M16 14v-4h8v4" />
+                <path class="water-drop" d="M33 28c0 0 4.5 5 4.5 7.8a4.5 4.5 0 1 1-9 0C28.5 33 33 28 33 28z" />
+              </svg>
+            </div>
+            <h3 data-i18n="srv_plumbing_title">أعمال السباكة</h3>
+            <p data-i18n="srv_plumbing_desc">كشف التسربات إلكترونياً، تسليك المجاري، وتركيب السخانات والأدوات الصحية.</p>
+            <div class="service-footer">
+              <span class="service-price"><span data-i18n="starts_from">يبدأ من</span> <strong data-i18n="price_89">89 ريال</strong></span>
+              <span class="service-link" data-i18n="choose_btn">اختر الخدمة ←</span>
+            </div>
+          </article>
+
+          <!-- 3. Electricity -->
+          <article class="service-card glass-card reveal" data-reveal="fade-up" data-delay="120" data-service="electricity" tabindex="0">
+            <div class="card-glow" aria-hidden="true"></div>
+            <div class="service-icon icon-electricity">
+              <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <polygon class="elec-bolt" points="26 6 12 26 23 26 21 42 36 22 25 22 26 6" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3 data-i18n="srv_elec_title">الصيانة الكهربائية</h3>
+            <p data-i18n="srv_elec_desc">إصلاح الأعطال والالتماس، فحص القواطع، وتركيب الإنارة الذكية والمفاتيح.</p>
+            <div class="service-footer">
+              <span class="service-price"><span data-i18n="starts_from">يبدأ من</span> <strong data-i18n="price_89">89 ريال</strong></span>
+              <span class="service-link" data-i18n="choose_btn">اختر الخدمة ←</span>
+            </div>
+          </article>
+
+          <!-- 4. Cleaning -->
+          <article class="service-card glass-card reveal" data-reveal="fade-up" data-delay="180" data-service="cleaning" tabindex="0">
+            <div class="card-glow" aria-hidden="true"></div>
+            <div class="service-icon icon-cleaning">
+              <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <path class="clean-sparkle-1" d="M24 8l2.2 5.8L32 16l-5.8 2.2L24 24l-2.2-5.8L16 16l5.8-2.2L24 8z" stroke-linejoin="round" />
+                <path class="clean-sparkle-2" d="M35 26l1.4 3.6L40 31l-3.6 1.4L35 36l-1.4-3.6L30 31l3.6-1.4L35 26z" stroke-linejoin="round" />
+                <path class="clean-sparkle-3" d="M13 28l1.2 2.8L17 32l-2.8 1.2L13 36l-1.2-2.8L9 32l2.8-1.2L13 28z" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3 data-i18n="srv_clean_title">تنظيف المنازل والفلل</h3>
+            <p data-i18n="srv_clean_desc">تنظيف عميق بالبخار، غسيل المجالس والكنب، وتعقيم شامل بمواد آمنة.</p>
+            <div class="service-footer">
+              <span class="service-price"><span data-i18n="starts_from">يبدأ من</span> <strong data-i18n="price_149">149 ريال</strong></span>
+              <span class="service-link" data-i18n="choose_btn">اختر الخدمة ←</span>
+            </div>
+          </article>
+
+          <!-- 5. Pest Control -->
+          <article class="service-card glass-card reveal" data-reveal="fade-up" data-delay="0" data-service="pest" tabindex="0">
+            <div class="card-glow" aria-hidden="true"></div>
+            <div class="service-icon icon-pest">
+              <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <path d="M24 7L38 13V23C38 32.5 31.8 39 24 41.5C16.2 39 10 32.5 10 23V13L24 7Z" />
+                <circle class="pest-wave" cx="24" cy="24" r="6" />
+                <path d="M24 18v12M18 24h12" stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3 data-i18n="srv_pest_title">مكافحة الحشرات</h3>
+            <p data-i18n="srv_pest_desc">رش آمن بدون رائحة مصرح من هيئة الدواء والغذاء مع ضمان عدم العودة.</p>
+            <div class="service-footer">
+              <span class="service-price"><span data-i18n="starts_from">يبدأ من</span> <strong data-i18n="price_179">179 ريال</strong></span>
+              <span class="service-link" data-i18n="choose_btn">اختر الخدمة ←</span>
+            </div>
+          </article>
+
+          <!-- 6. Furniture Moving -->
+          <article class="service-card glass-card reveal" data-reveal="fade-up" data-delay="60" data-service="moving" tabindex="0">
+            <div class="card-glow" aria-hidden="true"></div>
+            <div class="service-icon icon-moving">
+              <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <g class="moving-truck">
+                  <rect x="6" y="15" width="22" height="16" rx="2" />
+                  <path d="M28 20h8l5 5v6H28V20z" stroke-linejoin="round" />
+                  <circle cx="14" cy="34" r="3" />
+                  <circle cx="34" cy="34" r="3" />
+                </g>
+              </svg>
+            </div>
+            <h3 data-i18n="srv_moving_title">نقل الأثاث</h3>
+            <p data-i18n="srv_moving_desc">فك وتركيب وتغليف احترافي بسيارات مجهزة مع حماية كاملة للمقتنيات.</p>
+            <div class="service-footer">
+              <span class="service-price"><span data-i18n="starts_from">يبدأ من</span> <strong data-i18n="price_349">349 ريال</strong></span>
+              <span class="service-link" data-i18n="choose_btn">اختر الخدمة ←</span>
+            </div>
+          </article>
+
+          <!-- 7. Painting -->
+          <article class="service-card glass-card reveal" data-reveal="fade-up" data-delay="120" data-service="painting" tabindex="0">
+            <div class="card-glow" aria-hidden="true"></div>
+            <div class="service-icon icon-painting">
+              <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <g class="paint-roller">
+                  <rect x="10" y="10" width="22" height="8" rx="2" />
+                  <path d="M32 14h4v8l-12 4v12" stroke-linecap="round" stroke-linejoin="round" />
+                </g>
+              </svg>
+            </div>
+            <h3 data-i18n="srv_paint_title">أعمال الدهانات</h3>
+            <p data-i18n="srv_paint_desc">دهانات داخلية وخارجية بأرقى التشطيبات الحديثة ومعالجة الرطوبة والتشققات.</p>
+            <div class="service-footer">
+              <span class="service-price"><span data-i18n="starts_from">يبدأ من</span> <strong data-i18n="price_299">299 ريال</strong></span>
+              <span class="service-link" data-i18n="choose_btn">اختر الخدمة ←</span>
+            </div>
+          </article>
+
+          <!-- 8. Roof Insulation -->
+          <article class="service-card glass-card reveal" data-reveal="fade-up" data-delay="180" data-service="insulation" tabindex="0">
+            <div class="card-glow" aria-hidden="true"></div>
+            <div class="service-icon icon-insulation">
+              <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <path d="M8 22L24 10L40 22" stroke-linecap="round" stroke-linejoin="round" />
+                <path class="insul-layer-1" d="M12 28h24" stroke-linecap="round" />
+                <path class="insul-layer-2" d="M10 34h28" stroke-linecap="round" />
+                <path class="insul-layer-3" d="M14 40h20" stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3 data-i18n="srv_insul_title">عزل الأسطح والخزانات</h3>
+            <p data-i18n="srv_insul_desc">عزل مائي وحراري بالفوم والإيبوكسي لحماية المبنى وتقليل استهلاك الكهرباء.</p>
+            <div class="service-footer">
+              <span class="service-price"><span data-i18n="starts_from">يبدأ من</span> <strong data-i18n="price_399">399 ريال</strong></span>
+              <span class="service-link" data-i18n="choose_btn">اختر الخدمة ←</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. 3-STEP BOOKING STEPPER -->
+    <section id="booking" class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal" data-reveal="fade-up">
+          <span class="section-tag" data-i18n="book_tag">حجز فوري</span>
+          <h2 class="section-title metallic-text" data-i18n="book_title">اطلب خدمتك في 3 خطوات بسيطة</h2>
+          <p class="section-desc" data-i18n="book_desc">خطوات واضحة وسريعة تنتهي برسالة واتساب جاهزة ومؤكدة لفريق العمليات.</p>
+        </div>
+
+        <div class="stepper-shell glass-card reveal" data-reveal="zoom">
+          <!-- Stepper Header & Animated Progress -->
+          <div class="stepper-header">
+            <div class="stepper-steps" role="tablist" aria-label="خطوات طلب الخدمة">
+              <div class="step-pill is-active" data-step-indicator="1">
+                <span class="step-num">1</span>
+                <span class="step-label" data-i18n="step_1_label">اختيار الخدمة</span>
+              </div>
+              <div class="step-pill" data-step-indicator="2">
+                <span class="step-num">2</span>
+                <span class="step-label" data-i18n="step_2_label">الموقع والموعد</span>
+              </div>
+              <div class="step-pill" data-step-indicator="3">
+                <span class="step-num">3</span>
+                <span class="step-label" data-i18n="step_3_label">بيانات التواصل</span>
+              </div>
+            </div>
+            <div class="stepper-progress-track" aria-hidden="true">
+              <div id="stepper-progress-fill" class="stepper-progress-fill"></div>
+            </div>
+          </div>
+
+          <form id="booking-form" class="stepper-body" novalidate>
+            <!-- STEP 1 -->
+            <div class="step-pane is-active" data-step="1">
+              <h3 class="step-heading" data-i18n="step_1_head">ما الخدمة التي تحتاجها اليوم؟</h3>
+              <div class="service-picker-grid" id="stepper-service-grid">
+                <button type="button" class="pick-card is-selected" data-value="ac" data-i18n="srv_ac">صيانة وتنظيف تكييف</button>
+                <button type="button" class="pick-card" data-value="plumbing" data-i18n="srv_plumbing">سباكة</button>
+                <button type="button" class="pick-card" data-value="electricity" data-i18n="srv_electricity">كهرباء</button>
+                <button type="button" class="pick-card" data-value="cleaning" data-i18n="srv_cleaning">تنظيف منازل</button>
+                <button type="button" class="pick-card" data-value="pest" data-i18n="srv_pest">مكافحة حشرات</button>
+                <button type="button" class="pick-card" data-value="moving" data-i18n="srv_moving">نقل أثاث</button>
+                <button type="button" class="pick-card" data-value="painting" data-i18n="srv_painting">دهانات</button>
+                <button type="button" class="pick-card" data-value="insulation" data-i18n="srv_insulation">عزل أسطح</button>
+              </div>
+              <input type="hidden" id="book-service" name="service" value="ac" />
+              <span id="step1-error" class="field-error" aria-live="polite"></span>
+
+              <div class="stepper-actions">
+                <span></span>
+                <button type="button" class="btn btn-primary btn-shine" data-next-step="2" data-i18n="btn_next">
+                  التالي: الموقع والموعد
+                </button>
+              </div>
+            </div>
+
+            <!-- STEP 2 -->
+            <div class="step-pane" data-step="2" hidden>
+              <h3 class="step-heading" data-i18n="step_2_head">حدد المدينة والحي والوقت المناسب</h3>
+              <div class="form-grid-2">
+                <div class="form-group">
+                  <label for="book-city" data-i18n="label_city">المدينة</label>
+                  <select id="book-city" name="city" required>
+                    <option value="riyadh" data-i18n="city_riyadh">الرياض</option>
+                    <option value="jeddah" data-i18n="city_jeddah">جدة</option>
+                    <option value="dammam" data-i18n="city_dammam">الدمام</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label for="book-district" data-i18n="label_district">الحي</label>
+                  <select id="book-district" name="district" required></select>
+                  <span id="district-error" class="field-error" aria-live="polite"></span>
+                </div>
+
+                <div class="form-group form-span-2">
+                  <label for="book-time" data-i18n="label_time">الموعد المفضل</label>
+                  <select id="book-time" name="time" required>
+                    <option value="urgent" data-i18n="time_urgent">طارئ - خلال 60 دقيقة</option>
+                    <option value="today_evening" data-i18n="time_today_pm">اليوم - الفترة المسائية (4م - 10م)</option>
+                    <option value="tomorrow_morning" data-i18n="time_tmrw_am">غداً - الفترة الصباحية (8ص - 2م)</option>
+                    <option value="tomorrow_evening" data-i18n="time_tmrw_pm">غداً - الفترة المسائية (4م - 10م)</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="stepper-actions">
+                <button type="button" class="btn btn-outline" data-prev-step="1" data-i18n="btn_prev">السابق</button>
+                <button type="button" class="btn btn-primary btn-shine" data-next-step="3" data-i18n="btn_next_details">
+                  التالي: بيانات التواصل
+                </button>
+              </div>
+            </div>
+
+            <!-- STEP 3 -->
+            <div class="step-pane" data-step="3" hidden>
+              <h3 class="step-heading" data-i18n="step_3_head">أدخل بياناتك لإتمام الطلب</h3>
+              <div class="form-grid-2">
+                <div class="form-group">
+                  <label for="book-name" data-i18n="label_name">الاسم الكريم</label>
+                  <input id="book-name" name="name" type="text" placeholder="مثال: خالد العتيبي" required />
+                  <span id="name-error" class="field-error" aria-live="polite"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="book-phone" data-i18n="label_phone">رقم الجوال</label>
+                  <input id="book-phone" name="phone" type="tel" inputmode="tel" dir="ltr" placeholder="05XXXXXXXX" maxlength="14" required />
+                  <span id="phone-error" class="field-error" aria-live="polite"></span>
+                </div>
+
+                <div class="form-group form-span-2">
+                  <label for="book-notes" data-i18n="label_notes">ملاحظات إضافية (اختياري)</label>
+                  <textarea id="book-notes" name="notes" rows="2" placeholder="عدد المكيفات، وصف المشكلة، أو رقم الدور..."></textarea>
+                </div>
+              </div>
+
+              <div class="stepper-actions">
+                <button type="button" class="btn btn-outline" data-prev-step="2" data-i18n="btn_prev">السابق</button>
+                <button type="submit" class="btn btn-primary btn-shine" data-i18n="btn_review">
+                  مراجعة الملخص والإرسال
+                </button>
+              </div>
+            </div>
+
+            <!-- FINAL SUMMARY -->
+            <div class="step-pane" data-step="summary" hidden>
+              <div class="summary-card">
+                <div class="summary-badge" data-i18n="summary_badge">ملخص الطلب الجاهز</div>
+                <h3 data-i18n="summary_title">تأكد من بيانات طلبك قبل الإرسال</h3>
+
+                <dl class="summary-list" id="booking-summary-list"></dl>
+
+                <div class="stepper-actions">
+                  <button type="button" class="btn btn-outline" data-prev-step="3" data-i18n="btn_edit">تعديل البيانات</button>
+                  <a id="booking-whatsapp-btn" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-shine">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                      <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+                    </svg>
+                    <span data-i18n="btn_send_wa">إرسال الطلب عبر واتساب</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. COVERAGE AREAS -->
+    <section id="coverage" class="section">
+      <div class="container">
+        <div class="section-head reveal" data-reveal="fade-up">
+          <span class="section-tag" data-i18n="cov_tag">نطاق الخدمة</span>
+          <h2 class="section-title metallic-text" data-i18n="cov_title">فرق ميدانية تغطي أحياء ثلاث مدن كبرى</h2>
+          <p class="section-desc" data-i18n="cov_desc">توزيع جغرافي ذكي يضمن وصول أقرب فني معتمد إلى حيّك في وقت قياسي.</p>
+        </div>
+
+        <div class="coverage-wrapper glass-card reveal" data-reveal="fade-up">
+          <div class="coverage-tabs" role="tablist" aria-label="المدن المخدومة">
+            <button type="button" class="cov-tab is-active" role="tab" aria-selected="true" data-city-tab="riyadh" data-i18n="city_riyadh">الرياض</button>
+            <button type="button" class="cov-tab" role="tab" aria-selected="false" data-city-tab="jeddah" data-i18n="city_jeddah">جدة</button>
+            <button type="button" class="cov-tab" role="tab" aria-selected="false" data-city-tab="dammam" data-i18n="city_dammam">الدمام</button>
+          </div>
+
+          <div id="coverage-panel" class="coverage-panel"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. HOW WE WORK (ANIMATED TIMELINE) -->
+    <section id="how-it-works" class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal" data-reveal="fade-up">
+          <span class="section-tag" data-i18n="how_tag">آلية العمل</span>
+          <h2 class="section-title metallic-text" data-i18n="how_title">كيف نخدمك من الطلب حتى الضمان</h2>
+          <p class="section-desc" data-i18n="how_desc">مسار منظم يضمن الجودة والالتزام بالموعد من أول دقيقة.</p>
+        </div>
+
+        <div class="timeline" id="work-timeline">
+          <div class="timeline-track" aria-hidden="true">
+            <div id="timeline-fill" class="timeline-fill"></div>
+          </div>
+
+          <article class="timeline-step reveal" data-reveal="slide-right">
+            <div class="timeline-node">01</div>
+            <div class="timeline-card glass-card">
+              <h3 data-i18n="how_1_title">اختر الخدمة والمدينة</h3>
+              <p data-i18n="how_1_desc">حدد نوع الصيانة المطلوبة والحي والموعد في ثوانٍ بدون تعقيد أو تسجيل دخول.</p>
+            </div>
+          </article>
+
+          <article class="timeline-step reveal" data-reveal="slide-left">
+            <div class="timeline-node">02</div>
+            <div class="timeline-card glass-card">
+              <h3 data-i18n="how_2_title">توجيه أقرب فريق فني</h3>
+              <p data-i18n="how_2_desc">يتواصل معك المنسق فوراً لتأكيد التكلفة المبدئية وتحديد مسار الفني إلى موقعك.</p>
+            </div>
+          </article>
+
+          <article class="timeline-step reveal" data-reveal="slide-right">
+            <div class="timeline-node">03</div>
+            <div class="timeline-card glass-card">
+              <h3 data-i18n="how_3_title">تنفيذ احترافي ونظافة تامة</h3>
+              <p data-i18n="how_3_desc">ينجز الفني العمل بزي موحد ومعدات حديثة مع الحفاظ على نظافة المكان بالكامل.</p>
+            </div>
+          </article>
+
+          <article class="timeline-step reveal" data-reveal="slide-left">
+            <div class="timeline-node">04</div>
+            <div class="timeline-card glass-card">
+              <h3 data-i18n="how_4_title">الدفع بعد الرضا + ضمان 30 يوماً</h3>
+              <p data-i18n="how_4_desc">لا تدفع إلا بعد فحص العمل والتأكد من جودته، مع فاتورة وضمان ممتد لـ 30 يوماً.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. PRICE ESTIMATOR CALCULATOR -->
+    <section id="calculator" class="section">
+      <div class="container">
+        <div class="calc-layout">
+          <div class="calc-info reveal" data-reveal="slide-right">
+            <span class="section-tag" data-i18n="calc_tag">شفافية الأسعار</span>
+            <h2 class="section-title metallic-text" data-i18n="calc_title">حاسبة تقدير السعر الفورية</h2>
+            <p class="section-desc" data-i18n="calc_desc">احسب التكلفة التقريبية قبل الحجز باختيار نوع الخدمة والكمية المطلوبة.</p>
+            <ul class="calc-notes">
+              <li data-i18n="calc_note_1">الأسعار شاملة الفحص المبدئي وضمان 30 يوماً.</li>
+              <li data-i18n="calc_note_2">يتم تأكيد السعر النهائي قبل بدء التنفيذ.</li>
+              <li data-i18n="calc_note_3">خصم تلقائي عند طلب أكثر من وحدة أو غرفة.</li>
+            </ul>
+          </div>
+
+          <div class="calc-card glass-card reveal" data-reveal="slide-left">
+            <div class="form-group">
+              <label for="calc-service" data-i18n="label_service">الخدمة</label>
+              <select id="calc-service">
+                <option value="ac" data-i18n="srv_ac">صيانة وتنظيف تكييف</option>
+                <option value="plumbing" data-i18n="srv_plumbing">سباكة</option>
+                <option value="electricity" data-i18n="srv_electricity">كهرباء</option>
+                <option value="cleaning" data-i18n="srv_cleaning">تنظيف منازل</option>
+                <option value="pest" data-i18n="srv_pest">مكافحة حشرات</option>
+                <option value="moving" data-i18n="srv_moving">نقل أثاث</option>
+                <option value="painting" data-i18n="srv_painting">دهانات</option>
+                <option value="insulation" data-i18n="srv_insulation">عزل أسطح</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <div class="qty-label-row">
+                <label for="calc-qty-range" id="calc-unit-label" data-i18n="calc_qty_label">الكمية / الوحدات</label>
+                <span class="qty-badge" id="calc-qty-display">2</span>
+              </div>
+
+              <div class="qty-controls">
+                <button type="button" id="qty-minus" class="qty-btn" aria-label="تقليل الكمية">-</button>
+                <input id="calc-qty-range" type="range" min="1" max="12" value="2" />
+                <button type="button" id="qty-plus" class="qty-btn" aria-label="زيادة الكمية">+</button>
+              </div>
+            </div>
+
+            <div class="calc-urgency">
+              <label class="toggle-chip">
+                <input type="checkbox" id="calc-urgent" />
+                <span data-i18n="calc_urgent_label">زيارة طارئة خلال 60 دقيقة (+40 ريال)</span>
+              </label>
+            </div>
+
+            <div class="calc-result-box">
+              <span class="calc-result-label" data-i18n="calc_est_label">التكلفة التقديرية</span>
+              <div class="calc-price-wrap">
+                <strong id="calc-price" class="metallic-text">198</strong>
+                <span class="calc-currency" data-i18n="currency_sar">ريال</span>
+              </div>
+              <small id="calc-discount-note" class="calc-discount-note"></small>
+            </div>
+
+            <button type="button" id="calc-book-btn" class="btn btn-primary btn-shine btn-block" data-i18n="calc_book_cta">
+              احجز بهذا التقدير
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. WHY US + ANIMATED COUNTERS -->
+    <section id="why-us" class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal" data-reveal="fade-up">
+          <span class="section-tag" data-i18n="why_tag">لماذا رعاية</span>
+          <h2 class="section-title metallic-text" data-i18n="why_title">معايير صارمة تضع راحتك أولاً</h2>
+        </div>
+
+        <div class="why-grid">
+          <article class="why-card glass-card reveal" data-reveal="fade-up" data-delay="0">
+            <div class="why-icon">
+              <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <path d="M20 4L33 9.5V19C33 27.2 27.6 33.1 20 35.5C12.4 33.1 7 27.2 7 19V9.5L20 4Z" />
+                <path class="why-anim-check" d="M14.5 20L18.2 23.7L26 15.8" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3 data-i18n="why_1_t">ضمان 30 يوماً</h3>
+            <p data-i18n="why_1_d">إعادة فحص ومعالجة مجانية لأي ملاحظة خلال 30 يوماً من تاريخ الخدمة.</p>
+          </article>
+
+          <article class="why-card glass-card reveal" data-reveal="fade-up" data-delay="80">
+            <div class="why-icon">
+              <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <circle cx="20" cy="13" r="5" />
+                <path d="M9 33c0-5.5 4.9-10 11-10s11 4.5 11 10" stroke-linecap="round" />
+                <path class="why-anim-badge" d="M25 27h4M27 25v4" stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3 data-i18n="why_2_t">فنيون بزي موحد</h3>
+            <p data-i18n="why_2_d">طاقم مدرب بهوية واضحة، التزام تام بخصوصية المنزل، وتعقيم قبل الدخول.</p>
+          </article>
+
+          <article class="why-card glass-card reveal" data-reveal="fade-up" data-delay="160">
+            <div class="why-icon">
+              <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <rect x="6" y="10" width="28" height="20" rx="3" />
+                <path d="M6 17h28" />
+                <path class="why-anim-card" d="M12 24h8" stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3 data-i18n="why_3_t">دفع بعد الخدمة</h3>
+            <p data-i18n="why_3_d">معاينة النتيجة أولاً ثم الدفع نقداً أو شبكة مدى أو تحويل بنكي بكل يسر.</p>
+          </article>
+
+          <article class="why-card glass-card reveal" data-reveal="fade-up" data-delay="240">
+            <div class="why-icon">
+              <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <circle cx="20" cy="20" r="13" />
+                <path class="why-anim-hand" d="M20 12v8l5 3" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3 data-i18n="why_4_t">دعم 24 ساعة</h3>
+            <p data-i18n="why_4_d">فريق خدمة عملاء وطوارئ جاهز لاستقبال طلباتك طوال أيام الأسبوع.</p>
+          </article>
+        </div>
+
+        <!-- Animated Counters Bar -->
+        <div class="stats-bar glass-card reveal" data-reveal="zoom">
+          <div class="stat-item">
+            <div class="stat-value metallic-text">
+              <span class="counter" data-target="18500" data-prefix="+">0</span>
+            </div>
+            <span class="stat-label" data-i18n="stat_clients">عميل سعيد</span>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value metallic-text">
+              <span class="counter" data-target="42000" data-prefix="+">0</span>
+            </div>
+            <span class="stat-label" data-i18n="stat_jobs">خدمة منفذة</span>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value metallic-text">
+              <span class="counter" data-target="12" data-suffix="+">0</span>
+            </div>
+            <span class="stat-label" data-i18n="stat_years">سنة خبرة</span>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value metallic-text">
+              <span class="counter" data-target="4.9" data-decimals="1" data-suffix="/5">0</span>
+            </div>
+            <span class="stat-label" data-i18n="stat_rating">تقييم العملاء</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. BEFORE & AFTER COMPARISON SLIDER -->
+    <section id="before-after" class="section">
+      <div class="container">
+        <div class="section-head reveal" data-reveal="fade-up">
+          <span class="section-tag" data-i18n="ba_tag">نتائج ملموسة</span>
+          <h2 class="section-title metallic-text" data-i18n="ba_title">اسحب الشريط لمشاهدة الفرق قبل وبعد</h2>
+          <p class="section-desc" data-i18n="ba_desc">نحول الأعطال والأتربة إلى كفاءة ونظافة كالجديد تماماً.</p>
+        </div>
+
+        <div class="ba-wrapper glass-card reveal" data-reveal="zoom">
+          <div class="ba-compare" id="ba-compare" data-pos="50">
+            <!-- AFTER LAYER (Base) -->
+            <div class="ba-layer ba-after">
+              <svg class="ba-scene" viewBox="0 0 900 460" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                <defs>
+                  <linearGradient id="afterBg" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#17181c" />
+                    <stop offset="100%" stop-color="#0b0b0d" />
+                  </linearGradient>
+                  <linearGradient id="acBodyAfter" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#f2f4f8" />
+                    <stop offset="100%" stop-color="#c0c4cc" />
+                  </linearGradient>
+                </defs>
+                <rect width="900" height="460" fill="url(#afterBg)" />
+                <!-- Clean architectural wall lines -->
+                <line x1="0" y1="350" x2="900" y2="350" stroke="#2d2f36" stroke-width="2" />
+                <rect x="210" y="95" width="480" height="140" rx="18" fill="url(#acBodyAfter)" stroke="#ffffff" stroke-width="1.5" />
+                <rect x="235" y="182" width="430" height="22" rx="6" fill="#18191d" />
+                <!-- Clean silver louvers -->
+                <line x1="250" y1="193" x2="650" y2="193" stroke="#e6e8ec" stroke-width="2" />
+                <circle cx="640" cy="135" r="7" fill="#ffffff" />
+                <rect x="550" y="128" width="60" height="14" rx="7" fill="#141416" />
+                <text x="580" y="139" text-anchor="middle" fill="#ffffff" font-size="10" font-family="Tajawal">18°C</text>
+                <!-- Fresh airflow streams -->
+                <path d="M290 225 C280 265, 300 295, 285 335" stroke="#e6e8ec" stroke-width="2" fill="none" stroke-dasharray="6 6" opacity="0.7" />
+                <path d="M395 225 C385 265, 405 295, 390 335" stroke="#ffffff" stroke-width="2" fill="none" stroke-dasharray="6 6" opacity="0.8" />
+                <path d="M505 225 C495 265, 515 295, 500 335" stroke="#ffffff" stroke-width="2" fill="none" stroke-dasharray="6 6" opacity="0.8" />
+                <path d="M610 225 C600 265, 620 295, 605 335" stroke="#e6e8ec" stroke-width="2" fill="none" stroke-dasharray="6 6" opacity="0.7" />
+                <!-- Clean sparkles -->
+                <path d="M180 120 l4 10 10 4 -10 4 -4 10 -4-10 -10-4 10-4z" fill="#ffffff" opacity="0.85" />
+                <path d="M735 165 l3 7 7 3 -7 3 -3 7 -3-7 -7-3 7-3z" fill="#e6e8ec" opacity="0.8" />
+              </svg>
+              <span class="ba-label ba-label-after" data-i18n="ba_after">بعد الصيانة</span>
+            </div>
+
+            <!-- BEFORE LAYER (Clipped by JS) -->
+            <div class="ba-layer ba-before" id="ba-before-layer">
+              <svg class="ba-scene" viewBox="0 0 900 460" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                <rect width="900" height="460" fill="#0d0d0f" />
+                <line x1="0" y1="350" x2="900" y2="350" stroke="#222226" stroke-width="2" />
+                <!-- Dusty / tarnished AC unit -->
+                <rect x="210" y="95" width="480" height="140" rx="18" fill="#2a2b30" stroke="#555860" stroke-width="1.5" />
+                <rect x="235" y="182" width="430" height="22" rx="6" fill="#121214" />
+                <!-- Clogged dust patches & spots -->
+                <ellipse cx="320" cy="145" rx="62" ry="20" fill="#1b1c20" opacity="0.8" />
+                <ellipse cx="470" cy="135" rx="75" ry="24" fill="#1b1c20" opacity="0.85" />
+                <ellipse cx="590" cy="160" rx="45" ry="18" fill="#1b1c20" opacity="0.75" />
+                <path d="M250 188 L650 198" stroke="#666a73" stroke-width="2" stroke-dasharray="10 8" />
+                <!-- Dust particles / warning indicator -->
+                <circle cx="640" cy="135" r="7" fill="#6f737d" />
+                <circle cx="290" cy="245" r="3" fill="#666a73" />
+                <circle cx="340" cy="275" r="4" fill="#555860" />
+                <circle cx="430" cy="255" r="3" fill="#666a73" />
+                <circle cx="515" cy="285" r="5" fill="#555860" />
+                <circle cx="595" cy="250" r="3" fill="#666a73" />
+                <path d="M380 265 L400 285 M400 265 L380 285" stroke="#8a8f99" stroke-width="2" stroke-linecap="round" />
+                <path d="M490 265 L510 285 M510 265 L490 285" stroke="#8a8f99" stroke-width="2" stroke-linecap="round" />
+              </svg>
+              <span class="ba-label ba-label-before" data-i18n="ba_before">قبل الصيانة</span>
+            </div>
+
+            <!-- Draggable Handle -->
+            <div class="ba-divider" id="ba-divider" role="slider" tabindex="0" aria-label="مقارنة قبل وبعد" aria-valuemin="5" aria-valuemax="95" aria-valuenow="50">
+              <div class="ba-handle">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path d="M8 7l-5 5 5 5M16 7l5 5-5 5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. DAILY OFFER + FLIP COUNTDOWN -->
+    <section id="offers" class="section section-alt">
+      <div class="container">
+        <div class="offer-banner glass-card reveal" data-reveal="fade-up">
+          <div class="offer-content">
+            <span class="section-tag" data-i18n="offer_tag">عرض اليوم المحدود</span>
+            <h2 class="metallic-text" data-i18n="offer_title">خصم 20% على باقة غسيل وفحص المكيفات الشاملة</h2>
+            <p data-i18n="offer_desc">يشمل تنظيف الوحدة الداخلية والخارجية بالضغط العالي وفحص الفريون مجاناً عند حجز مكيفين أو أكثر اليوم.</p>
+            <a href="#booking" id="claim-offer-btn" class="btn btn-primary btn-shine" data-i18n="offer_cta">احجز العرض قبل انتهاء الوقت</a>
+          </div>
+
+          <div class="flip-countdown" aria-label="الوقت المتبقي للعرض">
+            <div class="flip-unit">
+              <div class="flip-card" id="flip-hours">
+                <span class="flip-num">00</span>
+              </div>
+              <span class="flip-label" data-i18n="cd_hours">ساعة</span>
+            </div>
+            <span class="flip-sep">:</span>
+            <div class="flip-unit">
+              <div class="flip-card" id="flip-minutes">
+                <span class="flip-num">00</span>
+              </div>
+              <span class="flip-label" data-i18n="cd_minutes">دقيقة</span>
+            </div>
+            <span class="flip-sep">:</span>
+            <div class="flip-unit">
+              <div class="flip-card" id="flip-seconds">
+                <span class="flip-num">00</span>
+              </div>
+              <span class="flip-label" data-i18n="cd_seconds">ثانية</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. REVIEWS SLIDER & FAQ ACCORDION -->
+    <section id="reviews-faq" class="section">
+      <div class="container">
+        <div class="reviews-faq-grid">
+          <!-- Reviews Slider -->
+          <div class="reviews-col reveal" data-reveal="slide-right">
+            <div class="section-head head-inline">
+              <div>
+                <span class="section-tag" data-i18n="rev_tag">تجارب العملاء</span>
+                <h2 class="section-title metallic-text" data-i18n="rev_title">ماذا قال عملاؤنا</h2>
+              </div>
+              <div class="slider-controls">
+                <button type="button" id="rev-prev" class="icon-btn" aria-label="السابق">‹</button>
+                <button type="button" id="rev-next" class="icon-btn" aria-label="التالي">›</button>
+              </div>
+            </div>
+
+            <div class="reviews-viewport glass-card" id="reviews-viewport">
+              <div class="reviews-track" id="reviews-track"></div>
+            </div>
+            <div class="slider-dots" id="reviews-dots" aria-label="مؤشرات الآراء"></div>
+          </div>
+
+          <!-- FAQ Accordion -->
+          <div id="faq" class="faq-col reveal" data-reveal="slide-left">
+            <div class="section-head head-inline">
+              <div>
+                <span class="section-tag" data-i18n="faq_tag">إجابات سريعة</span>
+                <h2 class="section-title metallic-text" data-i18n="faq_title">الأسئلة الشائعة</h2>
+              </div>
+            </div>
+
+            <div class="faq-list" id="faq-list"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 12. FOOTER -->
+  <footer id="site-footer" class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="brand">
+            <span class="brand-icon">
+              <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                <path d="M16 3L27 8V15.5C27 22.8 22.3 27.6 16 29.5C9.7 27.6 5 22.8 5 15.5V8L16 3Z" />
+                <path d="M11.5 16.2L14.8 19.5L21 12.8" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </span>
+            <span class="brand-text">
+              <strong data-i18n="brand_name">رعاية للصيانة</strong>
+              <small data-i18n="brand_sub">للصيانة والخدمات المنزلية</small>
+            </span>
+          </div>
+          <p class="footer-about" data-i18n="footer_about">
+            شريكك الموثوق لصيانة ونظافة المنازل في المملكة العربية السعودية بمعايير جودة عالية وضمان 30 يوماً.
+          </p>
+          <span class="demo-badge" data-i18n="demo_badge">موقع تجريبي للعرض</span>
+        </div>
+
+        <div class="footer-links">
+          <h3 data-i18n="footer_links_title">روابط سريعة</h3>
+          <a href="#services" data-i18n="nav_services">الخدمات</a>
+          <a href="#booking" data-i18n="nav_booking">اطلب خدمة</a>
+          <a href="#coverage" data-i18n="nav_coverage">مناطق التغطية</a>
+          <a href="#calculator" data-i18n="nav_calculator">حاسبة السعر</a>
+          <a href="#faq" data-i18n="nav_faq">الأسئلة الشائعة</a>
+        </div>
+
+        <div class="footer-contacts">
+          <h3 data-i18n="footer_cities_title">أرقام التواصل حسب المدينة</h3>
+          <ul class="city-phones">
+            <li>
+              <span data-i18n="city_riyadh">الرياض</span>
+              <a href="tel:+966501234567" dir="ltr" data-contact-tel="riyadh" data-contact-text="riyadh">050 123 4567</a>
+            </li>
+            <li>
+              <span data-i18n="city_jeddah">جدة</span>
+              <a href="tel:+966551234567" dir="ltr" data-contact-tel="jeddah" data-contact-text="jeddah">055 123 4567</a>
+            </li>
+            <li>
+              <span data-i18n="city_dammam">الدمام</span>
+              <a href="tel:+966531234567" dir="ltr" data-contact-tel="dammam" data-contact-text="dammam">053 123 4567</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span data-i18n="footer_copy">© 2026 رعاية للصيانة — جميع الحقوق محفوظة</span>
+        <span class="footer-note" data-i18n="footer_demo_note">نموذج عرض تفاعلي • الرياض • جدة • الدمام</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a
+    href="https://wa.me/966561234567" data-contact-wa="main"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="floating-whatsapp"
+    aria-label="تواصل عبر واتساب"
+  >
+    <span class="wa-pulse" aria-hidden="true"></span>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+      <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+    </svg>
+  </a>
+
+  <!-- Mobile Fixed Bottom Bar -->
+  <div class="mobile-bottom-bar" role="region" aria-label="تواصل سريع">
+    <a href="tel:+966561234567" class="mbar-btn mbar-call" data-contact-tel="main">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+      </svg>
+      <span data-i18n="mob_call">اتصل الآن</span>
+    </a>
+    <a href="https://wa.me/966561234567" data-contact-wa="main" target="_blank" rel="noopener noreferrer" class="mbar-btn mbar-wa">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+        <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+      </svg>
+      <span data-i18n="mob_wa">واتساب</span>
+    </a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
